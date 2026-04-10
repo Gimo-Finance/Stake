@@ -1,0 +1,642 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- ===== PRIMARY SEO ===== -->
+    <title>Gimo Finance — Stake $OG Tokens | Earn stOG at 15.26% APR | Liquid Staking on 0G Chain</title>
+    <meta name="description" content="Gimo Finance is the leading liquid staking protocol on 0G Chain. Stake your $OG tokens, receive $stOG, and earn up to 15.26% APR. Unstake anytime. Over 18M OG staked. Start staking now!">
+    <meta name="keywords" content="Gimo Finance, OG staking, $OG staking, stake OG tokens, stOG, stOG token, $stOG, 0G Chain staking, OG liquid staking, Gimo Finance staking, Gimo Finance unstake, OG token APR, 0G staking rewards, stake $OG, claim stOG, Gimo, OG DeFi, 0G Chain DeFi, liquid staking crypto, OG token rewards, stOG ERC20, OG staking platform, best OG staking, OG APR 15, Gimo Finance review, gimo finance og, $og staking rewards, og token stake, unstake og tokens, gimo staking app">
+    <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+    <meta name="author" content="Gimo Finance">
+    <link rel="canonical" href="https://gimofinance.net/">
+
+    <!-- ===== OPEN GRAPH ===== -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Gimo Finance — Stake $OG Tokens &amp; Earn $stOG | 15.26% APR">
+    <meta property="og:description" content="Stake your OG tokens on Gimo Finance and receive stOG — the liquid staking token on 0G Chain. 18M+ OG staked, 15.26% APR. Unstake anytime.">
+    <meta property="og:url" content="https://gimofinance.net/">
+    <meta property="og:site_name" content="Gimo Finance">
+    <meta property="og:image" content="https://gimofinance.net/og-image.png">
+
+    <!-- ===== TWITTER ===== -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Gimo Finance — Stake $OG Tokens | Earn stOG at 15.26% APR">
+    <meta name="twitter:description" content="Liquid staking for OG tokens on 0G Chain. Stake, earn stOG, unstake freely. 18M+ OG already staked.">
+    <meta name="twitter:image" content="https://gimofinance.net/og-image.png">
+
+    <!-- ===== JSON-LD STRUCTURED DATA ===== -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "WebApplication",
+        "name": "Gimo Finance",
+        "url": "https://gimofinance.net",
+        "description": "Gimo Finance is a liquid staking protocol on 0G Chain. Stake $OG tokens and receive $stOG with 15.26% APR.",
+        "applicationCategory": "DeFi, Staking",
+        "operatingSystem": "Web",
+        "offers": {
+            "@type": "Offer",
+            "description": "Stake OG tokens and earn 15.26% APR",
+            "price": "0",
+            "priceCurrency": "USD"
+        }
+    }
+    </script>
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+            {
+                "@type": "Question",
+                "name": "What is Gimo Finance?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Gimo Finance is a liquid staking protocol built on the 0G Chain. It allows users to stake their $OG tokens and receive $stOG (staked OG) tokens in return, while earning staking rewards at approximately 15.26% APR."
+                }
+            },
+            {
+                "@type": "Question",
+                "name": "How do I stake $OG tokens on Gimo Finance?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Connect your wallet to app.gimofinance.net, enter the amount of $OG you want to stake, and confirm the transaction. You will receive $stOG tokens representing your staked position."
+                }
+            },
+            {
+                "@type": "Question",
+                "name": "What is $stOG token?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "$stOG is an ERC-20 liquid staking token on 0G Chain issued by Gimo Finance. It represents your staked $OG position and accrues staking rewards over time. You can hold, transfer, or use $stOG in DeFi while your OG tokens remain staked."
+                }
+            },
+            {
+                "@type": "Question",
+                "name": "Can I unstake my OG tokens?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Yes. Gimo Finance supports unstaking. Simply navigate to the Unstake tab on the staking interface, enter your $stOG amount, and confirm the transaction to receive your $OG tokens back."
+                }
+            },
+            {
+                "@type": "Question",
+                "name": "What APR does Gimo Finance offer for OG staking?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Gimo Finance currently offers approximately 15.26% APR on $OG token staking. Rates may vary based on network conditions and total staked amount."
+                }
+            }
+        ]
+    }
+    </script>
+
+    <!-- ===== FONTS ===== -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&amp;display=swap" rel="stylesheet">
+
+    <style>
+        /* ===== RESET ===== */
+        *, *::before, *::after { margin:0; padding:0; box-sizing:border-box; }
+        html { scroll-behavior:smooth; }
+        body {
+            font-family:'Inter', system-ui, -apple-system, sans-serif;
+            background:#e8ecf4;
+            color:#1a1a2e;
+            line-height:1.6;
+            overflow-x:hidden;
+        }
+        a { text-decoration:none; color:inherit; }
+        img { max-width:100%; display:block; }
+
+        /* ===== HEADER / NAVBAR ===== */
+        .navbar {
+            background: linear-gradient(135deg, #f7a07a 0%, #f8b595 30%, #f6c89f 60%, #f5d0a9 100%);
+            padding: 14px 32px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+        .nav-left {
+            display:flex;
+            align-items:center;
+            gap:14px;
+        }
+        .logo-og {
+            width:48px; height:48px; border-radius:50%;
+            background:linear-gradient(135deg,#7c3aed,#6d28d9);
+            display:flex;align-items:center;justify-content:center;
+            color:#fff;font-weight:800;font-size:18px;
+        }
+        .logo-text {
+            display:flex; flex-direction:column;
+        }
+        .logo-text h1 {
+            font-size:28px; font-weight:800; color:#1a1a2e; line-height:1.1;
+        }
+        .logo-text h1 span.st { color:#6d28d9; }
+        .logo-text .chain-label {
+            font-size:12px; color:#555; font-weight:500;
+        }
+        .badge-erc {
+            background:#e0e7ff; color:#4338ca; font-size:11px; font-weight:700;
+            padding:3px 8px; border-radius:4px; margin-left:8px;
+        }
+        .badge-apr {
+            background:#22c55e; color:#fff; font-size:11px; font-weight:700;
+            padding:3px 10px; border-radius:4px; margin-left:6px;
+        }
+        .add-wallet-link {
+            font-size:13px; color:#4338ca; margin-left:12px; font-weight:500;
+        }
+
+        .nav-right {
+            display:flex; align-items:center; gap:16px;
+        }
+        .gimo-logo-img {
+            width:100px;
+        }
+        .btn-connect-wallet {
+            background:rgba(255,255,255,0.85);
+            border:1px solid #ddd;
+            padding:10px 20px;
+            border-radius:24px;
+            font-weight:600;
+            font-size:14px;
+            cursor:pointer;
+            transition:.2s;
+        }
+        .btn-connect-wallet:hover { background:#fff; }
+        .badge-mainnet {
+            background:#d9f99d; color:#365314; font-size:11px; font-weight:700;
+            padding:3px 10px; border-radius:4px;
+        }
+
+        /* ===== HERO / GRADIENT BANNER ===== */
+        .hero-gradient {
+            background: linear-gradient(135deg, #f7a07a 0%, #f8b595 25%, #f6c89f 50%, #f5d0a9 75%, #e8ecf4 100%);
+            padding: 0 32px 40px;
+        }
+
+        /* ===== MAIN LAYOUT ===== */
+        .main-container {
+            max-width:1120px;
+            margin: -10px auto 0;
+            padding:0 24px 60px;
+            display:flex;
+            gap:28px;
+            flex-wrap:wrap;
+        }
+
+        /* ===== STAKING CARD ===== */
+        .stake-card {
+            flex:1 1 520px;
+            background:#fff;
+            border-radius:20px;
+            box-shadow:0 4px 24px rgba(0,0,0,.06);
+            overflow:hidden;
+        }
+        .stake-tabs {
+            display:flex;
+        }
+        .stake-tab {
+            flex:1;
+            text-align:center;
+            padding:16px 0;
+            font-weight:700;
+            font-size:15px;
+            cursor:pointer;
+            transition:.2s;
+            border-bottom:3px solid transparent;
+            color:#888;
+        }
+        .stake-tab.active {
+            background:linear-gradient(90deg,#fde68a,#fbbf24,#f9a8d4);
+            color:#1a1a2e;
+            border-bottom:3px solid #f59e0b;
+        }
+        .stake-body {
+            padding:28px 28px 22px;
+        }
+
+        /* Token input */
+        .token-input-wrap {
+            display:flex;
+            align-items:center;
+            background:#fafafa;
+            border:1px solid #e5e7eb;
+            border-radius:14px;
+            padding:12px 16px;
+            gap:10px;
+        }
+        .token-icon-sm {
+            width:32px;height:32px;border-radius:50%;
+            background:linear-gradient(135deg,#7c3aed,#6d28d9);
+            display:flex;align-items:center;justify-content:center;
+            color:#fff;font-weight:800;font-size:12px;flex-shrink:0;
+        }
+        .token-select {
+            font-weight:700; font-size:15px; color:#1a1a2e;
+            background:none; border:none; cursor:pointer;
+        }
+        .token-input-wrap input {
+            flex:1; border:none; background:none; outline:none;
+            font-size:18px; font-weight:500; color:#1a1a2e; text-align:right;
+        }
+        .token-input-wrap input::placeholder { color:#ccc; }
+        .btn-max {
+            background:#f3f4f6; border:1px solid #d1d5db; border-radius:8px;
+            padding:6px 14px; font-weight:700; font-size:13px; cursor:pointer;
+        }
+        .balance-row {
+            text-align:right; font-size:13px; color:#888; margin-top:6px;
+        }
+
+        /* CTA */
+        .btn-cta-stake {
+            display:block; width:100%; margin-top:22px;
+            padding:16px 0; border:none; border-radius:14px;
+            background:linear-gradient(90deg,#fde68a,#f9a8d4);
+            font-size:17px; font-weight:700; color:#1a1a2e;
+            cursor:pointer; text-align:center;
+            transition:.25s;
+        }
+        .btn-cta-stake:hover {
+            transform:translateY(-2px);
+            box-shadow:0 6px 20px rgba(249,168,212,.45);
+        }
+
+        /* Info row */
+        .info-row {
+            display:flex; justify-content:space-between;
+            margin-top:20px; font-size:13px; color:#888;
+        }
+        .info-row .label { font-weight:500; }
+        .info-row .value { font-weight:700; color:#1a1a2e; }
+
+        /* ===== STATS PANEL ===== */
+        .stats-panel {
+            flex:1 1 380px;
+            display:flex; flex-direction:column; gap:20px;
+        }
+        .stat-box {
+            background:#fff;
+            border-radius:20px;
+            padding:26px 28px;
+            box-shadow:0 4px 24px rgba(0,0,0,.06);
+        }
+        .stat-box .label {
+            font-size:13px; color:#888; font-weight:600; margin-bottom:6px;
+        }
+        .stat-box .big-number {
+            font-size:32px; font-weight:800; color:#1a1a2e;
+        }
+
+        .contract-box {
+            background:linear-gradient(135deg,#ede9fe,#e0e7ff);
+            border-radius:20px;
+            padding:22px 24px;
+            box-shadow:0 4px 24px rgba(0,0,0,.04);
+        }
+        .contract-row {
+            margin-bottom:14px;
+        }
+        .contract-row:last-child { margin-bottom:0; }
+        .contract-row .clabel {
+            font-size:12px; font-weight:700; color:#6d28d9; margin-bottom:2px;
+        }
+        .contract-row .caddr {
+            font-size:12px; color:#4338ca; word-break:break-all;
+            font-family:'Courier New', monospace;
+        }
+
+        /* ===== SEO CONTENT SECTION ===== */
+        .seo-section {
+            max-width:1120px;
+            margin:0 auto;
+            padding:40px 24px 80px;
+        }
+        .seo-section h2 {
+            font-size:28px; font-weight:800; color:#1a1a2e;
+            margin-bottom:16px;
+        }
+        .seo-section h3 {
+            font-size:20px; font-weight:700; color:#4338ca;
+            margin:28px 0 10px;
+        }
+        .seo-section p {
+            font-size:15px; color:#444; margin-bottom:14px; line-height:1.75;
+        }
+        .seo-section ul {
+            padding-left:24px; margin-bottom:16px;
+        }
+        .seo-section ul li {
+            font-size:15px; color:#444; margin-bottom:8px; line-height:1.7;
+        }
+        .seo-grid {
+            display:grid; grid-template-columns:repeat(auto-fit, minmax(300px,1fr));
+            gap:24px; margin-top:30px;
+        }
+        .seo-grid-card {
+            background:#fff; border-radius:16px; padding:24px;
+            box-shadow:0 2px 16px rgba(0,0,0,.05);
+        }
+        .seo-grid-card h4 {
+            font-size:17px; font-weight:700; color:#1a1a2e; margin-bottom:8px;
+        }
+        .seo-grid-card p {
+            font-size:14px; color:#555;
+        }
+
+        /* FAQ */
+        .faq-item {
+            background:#fff; border-radius:14px; padding:20px 24px;
+            margin-bottom:14px; box-shadow:0 2px 12px rgba(0,0,0,.04);
+        }
+        .faq-item h4 {
+            font-size:16px; font-weight:700; color:#1a1a2e; margin-bottom:6px;
+        }
+        .faq-item p {
+            font-size:14px; color:#555; margin-bottom:0;
+        }
+
+        /* CTA BANNER */
+        .cta-banner {
+            background:linear-gradient(135deg,#7c3aed,#6d28d9,#4338ca);
+            border-radius:20px;
+            padding:48px 40px;
+            text-align:center;
+            margin-top:40px;
+        }
+        .cta-banner h2 {
+            color:#fff; font-size:30px; margin-bottom:12px;
+        }
+        .cta-banner p {
+            color:rgba(255,255,255,.85); font-size:16px; margin-bottom:24px;
+        }
+        .btn-go-stake {
+            display:inline-block;
+            padding:16px 48px;
+            background:linear-gradient(90deg,#fde68a,#f9a8d4);
+            color:#1a1a2e;
+            font-size:18px;
+            font-weight:800;
+            border-radius:14px;
+            transition:.25s;
+        }
+        .btn-go-stake:hover {
+            transform:translateY(-3px);
+            box-shadow:0 8px 30px rgba(249,168,212,.5);
+        }
+
+        /* FOOTER */
+        footer {
+            text-align:center; padding:30px 20px;
+            font-size:13px; color:#999;
+        }
+
+        /* ===== RESPONSIVE ===== */
+        @media(max-width:768px){
+            .navbar { flex-direction:column; gap:12px; padding:14px 16px; }
+            .main-container { flex-direction:column; padding:0 16px 40px; }
+            .cta-banner { padding:32px 20px; }
+            .cta-banner h2 { font-size:22px; }
+        }
+    </style>
+</head>
+<body>
+
+<!-- ===== HEADER / NAVBAR ===== -->
+<header class="navbar" role="banner">
+    <div class="nav-left">
+        <div class="logo-og" aria-label="0G Logo">0G</div>
+        <div class="logo-text">
+            <h1><span class="st">st</span>0G</h1>
+            <span class="chain-label">On 0G Chain</span>
+        </div>
+        <span class="badge-erc">ERC20</span>
+        <span class="badge-apr">15.26% APR ⓘ</span>
+        <a href="https://app.gimofinance.net" class="add-wallet-link" aria-label="Add stOG to Wallet">Add st0G to Wallet ↗</a>
+    </div>
+    <div class="nav-right">
+        <!-- Gimo mascot placeholder -->
+        <div style="display:flex;align-items:center;gap:8px;">
+            <span style="font-size:36px;">🐱</span>
+            <span style="font-size:32px;font-weight:900;color:#f59e0b;font-family:Inter,sans-serif;">Gimo</span>
+        </div>
+        <button class="btn-connect-wallet" aria-label="Connect Wallet">Connect Wallet</button>
+        <span class="badge-mainnet">Mainnet</span>
+    </div>
+</header>
+
+<!-- ===== HERO GRADIENT ===== -->
+<div class="hero-gradient" role="presentation"></div>
+
+<!-- ===== MAIN STAKING INTERFACE ===== -->
+<main class="main-container" role="main">
+
+    <!-- Staking Card -->
+    <section class="stake-card" aria-label="Stake OG Tokens">
+        <div class="stake-tabs" role="tablist">
+            <div class="stake-tab active" role="tab" aria-selected="true">Stake</div>
+            <div class="stake-tab" role="tab" aria-selected="false">Unstake</div>
+        </div>
+        <div class="stake-body">
+            <div class="token-input-wrap">
+                <div class="token-icon-sm">0G</div>
+                <span class="token-select">0G ▾</span>
+                <input type="text" placeholder="Amount" aria-label="Amount of OG tokens to stake">
+                <button class="btn-max" aria-label="Use maximum balance">Max</button>
+            </div>
+            <div class="balance-row">Balance: --</div>
+
+            <!-- CTA BUTTON — links to app.gimofinance.net -->
+            <a href="https://app.gimofinance.net" class="btn-cta-stake" rel="noopener" aria-label="Go to Stake OG tokens on Gimo Finance">
+                Go to Stake
+            </a>
+
+            <div class="info-row">
+                <div>
+                    <span class="label">Will Receive</span><br>
+                    <span class="value">-- st0G ▾</span>
+                </div>
+                <div style="text-align:center;">
+                    <span class="label">APR</span><br>
+                    <span class="value">15.26%</span>
+                </div>
+                <div style="text-align:right;">
+                    <span class="label">Est. Cost</span><br>
+                    <span class="value">$-- ▾</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Panel -->
+    <aside class="stats-panel" aria-label="Staking Statistics">
+        <div class="stat-box">
+            <div class="label">Total Staked</div>
+            <div class="big-number">18.195M 0G</div>
+        </div>
+        <div class="contract-box">
+            <div class="contract-row">
+                <div class="clabel">st0G Token Contract Address</div>
+                <div class="caddr">0x7bBC63D01CA42491c3E084C941c3EB6e55951404</div>
+            </div>
+            <div class="contract-row">
+                <div class="clabel">st0G Stake Contract Address</div>
+                <div class="caddr">0xAc06d1Df23a4Fa00981aFAC0f33A5936Bd2135aF</div>
+            </div>
+        </div>
+    </aside>
+
+</main>
+
+<!-- ===== SEO-RICH CONTENT ===== -->
+<section class="seo-section" aria-label="About Gimo Finance and OG Staking">
+
+    <h2>What Is Gimo Finance? — The Premier Liquid Staking Protocol for $OG Tokens on 0G Chain</h2>
+    <p><strong>Gimo Finance</strong> is a decentralized <strong>liquid staking protocol</strong> built natively on the <strong>0G Chain</strong>. It enables holders of <strong>$OG tokens</strong> to stake their assets and receive <strong>$stOG (staked OG)</strong> tokens in return — an ERC-20 liquid staking derivative that represents your staked position while accruing staking rewards automatically. With over <strong>18.195 million OG tokens already staked</strong> and a competitive <strong>APR of 15.26%</strong>, Gimo Finance has quickly become the go-to platform for OG token holders seeking passive yield without sacrificing liquidity.</p>
+
+    <p>Unlike traditional staking mechanisms that lock your tokens and render them unusable, Gimo Finance's <strong>liquid staking</strong> approach gives you full flexibility. Your <strong>$stOG tokens</strong> can be freely transferred, traded, or used as collateral in other DeFi protocols across the 0G ecosystem — all while your underlying $OG tokens continue to earn staking rewards on the network.</p>
+
+    <h3>How Does $OG Staking on Gimo Finance Work?</h3>
+    <p>Staking $OG tokens through <strong>Gimo Finance</strong> is designed to be seamless and accessible to both newcomers and experienced DeFi users:</p>
+    <ul>
+        <li><strong>Step 1: Connect Your Wallet</strong> — Navigate to <a href="https://app.gimofinance.net" rel="noopener"><strong>app.gimofinance.net</strong></a> and connect a compatible Web3 wallet (MetaMask, WalletConnect, Rabby, or any EVM-compatible wallet on 0G Chain).</li>
+        <li><strong>Step 2: Enter the Amount of $OG to Stake</strong> — Specify how many OG tokens you want to stake. Click "Max" to stake your entire available balance.</li>
+        <li><strong>Step 3: Confirm the Transaction</strong> — Review the estimated $stOG you will receive, the current APR (approximately 15.26%), and the estimated gas cost. Confirm the transaction in your wallet.</li>
+        <li><strong>Step 4: Receive $stOG Tokens</strong> — Once the transaction is confirmed on-chain, $stOG tokens will appear in your wallet. These tokens represent your staked $OG plus accumulated rewards over time.</li>
+        <li><strong>Step 5: Earn Rewards Passively</strong> — Your staking rewards accrue continuously. The value of $stOG relative to $OG increases over time as network staking rewards are distributed.</li>
+    </ul>
+
+    <h3>What Is the $stOG Token?</h3>
+    <p>The <strong>$stOG token</strong> (staked OG) is an <strong>ERC-20 token on the 0G Chain</strong> issued by Gimo Finance. It serves as a liquid representation of your staked $OG position. Key characteristics of $stOG include:</p>
+    <ul>
+        <li><strong>Liquid &amp; Transferable</strong> — Unlike natively staked tokens, $stOG can be sent, received, and traded freely.</li>
+        <li><strong>Value-Accruing</strong> — The exchange rate of $stOG to $OG increases over time as staking rewards accumulate, meaning each $stOG becomes redeemable for more $OG.</li>
+        <li><strong>DeFi Composable</strong> — $stOG can be used as collateral in lending protocols, provided as liquidity in DEXs, or integrated into yield strategies across the 0G Chain ecosystem.</li>
+        <li><strong>Smart Contract Verified</strong> — The stOG token contract (<code>0x7bBC63D01CA42491c3E084C941c3EB6e55951404</code>) and the staking contract (<code>0xAc06d1Df23a4Fa00981aFAC0f33A5936Bd2135aF</code>) are deployed and verifiable on the 0G Chain.</li>
+    </ul>
+
+    <h3>How to Unstake $OG Tokens on Gimo Finance</h3>
+    <p><strong>Gimo Finance unstaking</strong> is just as straightforward as staking. If you decide you want to redeem your original $OG tokens, simply switch to the <strong>"Unstake"</strong> tab on the staking interface at <a href="https://app.gimofinance.net" rel="noopener">app.gimofinance.net</a>. Enter the amount of $stOG you wish to unstake, confirm the transaction, and your $OG tokens — along with any accrued rewards — will be returned to your wallet. The unstaking process on Gimo Finance is designed to be smooth and transparent, with clear estimated costs displayed before you confirm.</p>
+
+    <h3>Why Choose Gimo Finance for OG Staking?</h3>
+
+    <div class="seo-grid">
+        <div class="seo-grid-card">
+            <h4>🔥 15.26% APR</h4>
+            <p>Gimo Finance offers one of the highest staking APRs in the 0G Chain ecosystem. Earn competitive rewards simply by holding $stOG — no active management required.</p>
+        </div>
+        <div class="seo-grid-card">
+            <h4>💧 Full Liquidity</h4>
+            <p>Your staked assets remain liquid through $stOG tokens. Use them across DeFi — swap, lend, provide liquidity, or simply hold and watch your rewards grow.</p>
+        </div>
+        <div class="seo-grid-card">
+            <h4>🛡️ Secure &amp; Transparent</h4>
+            <p>Gimo Finance smart contracts are deployed on 0G Chain with verified addresses. All staking statistics, including total staked OG, are visible on-chain in real time.</p>
+        </div>
+        <div class="seo-grid-card">
+            <h4>⚡ Instant Staking</h4>
+            <p>Stake your $OG tokens and receive $stOG immediately in the same transaction. No waiting periods, no lock-ups for the staking process itself.</p>
+        </div>
+        <div class="seo-grid-card">
+            <h4>🔓 Flexible Unstaking</h4>
+            <p>Gimo Finance allows you to unstake your $OG at any time. The unstake feature gives you full control over your assets without penalties.</p>
+        </div>
+        <div class="seo-grid-card">
+            <h4>🌐 Built on 0G Chain</h4>
+            <p>0G Chain is the first modular AI chain designed for data availability and scalability. Gimo Finance leverages this infrastructure for fast, low-cost staking transactions.</p>
+        </div>
+    </div>
+
+    <h3>Gimo Finance Staking Statistics</h3>
+    <p>As of the latest data, here are the key metrics for Gimo Finance's OG staking platform:</p>
+    <ul>
+        <li><strong>Total OG Staked:</strong> 18,195,000+ OG tokens</li>
+        <li><strong>Current APR:</strong> 15.26%</li>
+        <li><strong>Staking Token:</strong> $stOG (ERC-20 on 0G Chain)</li>
+        <li><strong>stOG Token Contract:</strong> 0x7bBC63D01CA42491c3E084C941c3EB6e55951404</li>
+        <li><strong>stOG Stake Contract:</strong> 0xAc06d1Df23a4Fa00981aFAC0f33A5936Bd2135aF</li>
+        <li><strong>Network:</strong> 0G Chain (Mainnet)</li>
+    </ul>
+
+    <h3>$OG Token — Overview</h3>
+    <p>The <strong>$OG token</strong> is the native utility and governance token of the <strong>0G (Zero Gravity) Chain</strong> — a next-generation modular AI blockchain designed for extreme data throughput and availability. $OG is used for transaction fees, staking to secure the network, and governance participation. By staking $OG through <strong>Gimo Finance</strong>, token holders contribute to the security and decentralization of the 0G network while earning attractive staking rewards in the form of $stOG.</p>
+
+    <h3>0G Chain — The Infrastructure Behind Gimo Finance</h3>
+    <p>The <strong>0G Chain</strong> (Zero Gravity) is an innovative Layer 1 blockchain engineered specifically for AI applications and modular data availability. It provides the high-performance, low-cost infrastructure that makes Gimo Finance's liquid staking protocol efficient and affordable. Key features of 0G Chain include programmable data availability, ultra-high throughput, and EVM compatibility — making it an ideal home for DeFi protocols like Gimo Finance.</p>
+
+    <h3>Frequently Asked Questions about Gimo Finance &amp; OG Staking</h3>
+
+    <div class="faq-item">
+        <h4>What is Gimo Finance?</h4>
+        <p>Gimo Finance is a liquid staking protocol built on the 0G Chain. It allows users to stake their $OG tokens and receive $stOG (staked OG) tokens in return, while earning staking rewards at approximately 15.26% APR. Over 18 million OG tokens are currently staked through the platform.</p>
+    </div>
+
+    <div class="faq-item">
+        <h4>How do I stake $OG tokens on Gimo Finance?</h4>
+        <p>Visit <a href="https://app.gimofinance.net" rel="noopener"><strong>app.gimofinance.net</strong></a>, connect your Web3 wallet, enter the amount of $OG you wish to stake, and confirm the transaction. You will receive $stOG tokens representing your staked position and future rewards.</p>
+    </div>
+
+    <div class="faq-item">
+        <h4>What is the $stOG token and how does it work?</h4>
+        <p>$stOG is an ERC-20 liquid staking token on 0G Chain issued by Gimo Finance. It represents your staked $OG plus accumulated rewards. The value of $stOG relative to $OG increases over time. You can hold, transfer, or use $stOG in DeFi applications while your OG tokens remain staked and earning rewards.</p>
+    </div>
+
+    <div class="faq-item">
+        <h4>Can I unstake my OG tokens from Gimo Finance?</h4>
+        <p>Yes, Gimo Finance fully supports unstaking. Navigate to the "Unstake" tab on the staking interface at app.gimofinance.net, enter the amount of $stOG you want to redeem, and confirm the transaction. Your original $OG tokens plus earned rewards will be returned to your wallet.</p>
+    </div>
+
+    <div class="faq-item">
+        <h4>What APR does Gimo Finance offer for OG staking?</h4>
+        <p>Gimo Finance currently offers approximately 15.26% APR on $OG token staking. This rate may fluctuate based on network conditions, validator performance, and the total amount of OG staked across the protocol.</p>
+    </div>
+
+    <div class="faq-item">
+        <h4>Is Gimo Finance safe?</h4>
+        <p>Gimo Finance's smart contracts are deployed on the 0G Chain mainnet with publicly verifiable contract addresses. The stOG token contract and staking contract addresses are displayed transparently on the platform. As with all DeFi protocols, users should do their own research and understand smart contract risks.</p>
+    </div>
+
+    <div class="faq-item">
+        <h4>What wallets are compatible with Gimo Finance?</h4>
+        <p>Gimo Finance supports any EVM-compatible wallet that can connect to the 0G Chain, including MetaMask, WalletConnect, Rabby Wallet, and other popular Web3 wallets.</p>
+    </div>
+
+    <div class="faq-item">
+        <h4>How much OG is currently staked on Gimo Finance?</h4>
+        <p>Over 18.195 million OG tokens are currently staked through Gimo Finance, demonstrating strong community trust and adoption of the protocol's liquid staking solution.</p>
+    </div>
+
+    <!-- CTA BANNER -->
+    <div class="cta-banner">
+        <h2>Start Staking $OG Tokens on Gimo Finance Today</h2>
+        <p>Earn 15.26% APR. Receive $stOG. Stay liquid. Over 18M OG already staked.</p>
+        <a href="https://app.gimofinance.net" class="btn-go-stake" rel="noopener" aria-label="Go to Stake OG tokens now">
+            Go to Stake
+        </a>
+    </div>
+
+    <h3>Gimo Finance — Key Resources &amp; Links</h3>
+    <ul>
+        <li><strong>Staking App:</strong> <a href="https://app.gimofinance.net" rel="noopener">app.gimofinance.net</a> — Stake &amp; unstake $OG tokens, claim $stOG</li>
+        <li><strong>stOG Token Contract (0G Chain):</strong> <code>0x7bBC63D01CA42491c3E084C941c3EB6e55951404</code></li>
+        <li><strong>stOG Stake Contract (0G Chain):</strong> <code>0xAc06d1Df23a4Fa00981aFAC0f33A5936Bd2135aF</code></li>
+        <li><strong>Network:</strong> 0G Chain Mainnet</li>
+        <li><strong>Token Standard:</strong> ERC-20</li>
+    </ul>
+
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer>
+    <p>&amp;copy; 2024–2025 Gimo Finance. All rights reserved. Liquid staking for $OG on 0G Chain.</p>
+    <p style="margin-top:6px;font-size:12px;color:#bbb;">Gimo Finance · OG Staking · stOG Token · 0G Chain · Liquid Staking · DeFi</p>
+</footer>
+
+</body>
+</html>
